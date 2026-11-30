@@ -1,7 +1,7 @@
 # Complete 5-Page Power BI Analytics & Visualization Blueprint
 ## NIRF 2025 Engineering College Value-for-Money (VFM) Project
 **Project ID:** AccioJob DA-16 (*"Is that college worth the fees?"*)  
-**Active Report File:** `NIRF_Engineering_VFM_Analytics.pbix` (1920×1080 Widescreen)  
+**Active Report File:** `NIRF_Engineering_VFM_Analytics.pbix`  
 **Primary Dataset:** `data/colleges_final.csv` (100 Institutions, 97 Eligible 4-Yr UG Programs)
 
 ---

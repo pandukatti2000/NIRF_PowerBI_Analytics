@@ -48,7 +48,7 @@ NIRF median salaries only count students who actually received campus offers; un
 
 ## 3. Power BI Dashboard Architecture (`.pbix`)
 
-The interactive dashboard file is **`NIRF_Engineering_VFM_Analytics.pbix`** (1920×1080 Widescreen). It contains **5 purpose-built analytical pages** designed with maximum clarity and 2 to 4 high-impact visuals per page:
+The Power BI report (`NIRF_Engineering_VFM_Analytics.pbix`) is organized into five focused analytical views:
 
 ```text
 ├── Page 1: Executive Overview (3 Visuals)
@@ -108,25 +108,26 @@ CALCULATE(AVERAGE(colleges_final[placement_percentage]), colleges_final[placemen
 
 ## 5. Executive Presentation Deck (`NIRF_PowerBI_Presentation.pptx`)
 
-The presentation deck is streamlined into **strictly 6 widescreen slides** designed for a fast-paced 2-minute pitch:
-1. **Slide 1 — The Hook:** *"Do Higher NIRF Ranks Guarantee Better Placements? Think Again."* (By: Panduranga Katti)
-2. **Slide 2 — The Core Metric:** $\text{Fee-to-Salary Ratio}$ with the 224× disparity shock (Jadavpur vs. SRM IST).
-3. **Slide 3 — The Mid-Tier Trap:** Visualizing fee escalation and salary drop across Rank Bands 1 to 4.
-4. **Slide 4 — Geographic ROI:** State-level recovery times featuring the India TopoJSON shape map visual.
-5. **Slide 5 — Placement Reliability:** The 4-quadrant scatter chart exposing danger-zone institutions.
-6. **Slide 6 — The Final Decision:** 3 actionable golden rules for families choosing colleges.
+Summary of the presentation structure:
+1. **The Hook:** Placements vs. NIRF ranking disparity and the middle-class family dilemma.
+2. **The Core Metric:** Fee-to-Salary Ratio comparing public institutions against private universities.
+3. **The Mid-Tier Trap:** Tuition inflation across Rank Bands 26–75 alongside declining median salaries.
+4. **Geographic ROI:** State-level recovery timelines and regional salary benchmarks.
+5. **Placement Reliability:** Identifying high-fee institutions with low placement rates.
+6. **Strategic Decision Rules:** Actionable decision framework for prospective students and parents.
 
 ---
 
 ## 6. Repository Artifacts
 
-* **Power BI File:** [`NIRF_Engineering_VFM_Analytics.pbix`](NIRF_Engineering_VFM_Analytics.pbix) (Widescreen 1080p 5-page report).
-* **PowerPoint Presentation:** [`NIRF_PowerBI_Presentation.pptx`](NIRF_PowerBI_Presentation.pptx) (Strictly 6 widescreen slides).
-* **Slide Notes & Outline:** [`PRESENTATION_OUTLINE.md`](PRESENTATION_OUTLINE.md).
-* **Visualization Blueprint:** [`POWERBI_BLUEPRINT.md`](POWERBI_BLUEPRINT.md) (Complete field mappings and DAX library).
-* **Source Citations Log:** [`fee_sources.md`](fee_sources.md) (Audited references for all 100 institutions).
-* **India TopoJSON Map:** [`india_states_powerbi.topojson`](india_states_powerbi.topojson) (Boundary definitions for India state visual).
-* **Assets Directory:** [`assets/`](assets/) (High-resolution chart visuals embedded in PPT and README).
+* **Power BI Dashboard:** [`NIRF_Engineering_VFM_Analytics.pbix`](NIRF_Engineering_VFM_Analytics.pbix)
+* **Presentation Video:** [`NIRF_PowerBI_Presentation.mp4`](NIRF_PowerBI_Presentation.mp4)
+* **Presentation Deck:** [`NIRF_PowerBI_Presentation.pptx`](NIRF_PowerBI_Presentation.pptx)
+* **Slide Notes:** [`PRESENTATION_OUTLINE.md`](PRESENTATION_OUTLINE.md)
+* **Visual Blueprint & DAX:** [`POWERBI_BLUEPRINT.md`](POWERBI_BLUEPRINT.md)
+* **Fee Audit Trail:** [`fee_sources.md`](fee_sources.md)
+* **India Map Boundaries:** [`india_states_powerbi.topojson`](india_states_powerbi.topojson)
+* **Visual Assets:** [`assets/`](assets/)
 
 ---
 

@@ -3,8 +3,8 @@
 
 **Author:** Panduranga Katti  
 **PowerPoint File:** [`NIRF_PowerBI_Presentation.pptx`](NIRF_PowerBI_Presentation.pptx)  
-**Target Duration:** Exactly 120 Seconds (2 Minutes)  
-**Structure:** Strictly 6 High-Impact Widescreen Slides (16:9)
+**Target Duration:** 2 Minutes  
+**Presentation Format:** 6-Slide Executive Deck
 
 ---
 
