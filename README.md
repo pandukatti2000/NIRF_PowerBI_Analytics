@@ -109,12 +109,12 @@ CALCULATE(AVERAGE(colleges_final[placement_percentage]), colleges_final[placemen
 ## 5. Executive Presentation Deck (`NIRF_PowerBI_Presentation.pptx`)
 
 Summary of the presentation structure:
-1. **The Hook:** Placements vs. NIRF ranking disparity and the middle-class family dilemma.
-2. **The Core Metric:** Fee-to-Salary Ratio comparing public institutions against private universities.
-3. **The Mid-Tier Trap:** Tuition inflation across Rank Bands 26–75 alongside declining median salaries.
-4. **Geographic ROI:** State-level recovery timelines and regional salary benchmarks.
-5. **Placement Reliability:** Identifying high-fee institutions with low placement rates.
-6. **Strategic Decision Rules:** Actionable decision framework for prospective students and parents.
+1. **Title & Executive Framing:** Is That College Worth the Fees? (By: Panduranga Katti)
+2. **Core Metric:** Evaluating 4-Year Academic Fees Against Median Salary
+3. **Rank Band Analysis:** Academic Fees and Placement Trends Across Tiers
+4. **Geographic Distribution:** State-Level Fee Recovery and Placements
+5. **Placement Reliability:** Placement Reliability vs. Total Academic Fee Exposure
+6. **Strategic Decision Rules:** Strategic Recommendations & Decision Framework for Families
 
 ---
 
