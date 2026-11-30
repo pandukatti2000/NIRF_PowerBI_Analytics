@@ -10,3 +10,6 @@ __pycache__/
 Thumbs.db
 .DS_Store
 ~$*
+
+# Video Exports
+*.mp4
